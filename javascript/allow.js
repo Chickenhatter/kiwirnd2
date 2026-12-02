@@ -1,6 +1,7 @@
 import { config } from './config.js';
 //Hi kyle, :3c, pls don't steal my keys
 
+let resultsContainer = document.getElementById('results');
 //pressing buttons
 async function toggleCheckIn(person, buttonElement, statusTextElement) {
     const newStatus = !person.checked_in;
@@ -29,6 +30,7 @@ async function toggleCheckIn(person, buttonElement, statusTextElement) {
         chckinout(buttonElement, statusTextElement, person.checked_in);
         updateCounts();
     } catch (error) {
+        resultsContainer.textContent = 'Failed to update check-in status'
         console.error('Failed to update check-in status:', error);
     } finally {
         buttonElement.disabled = false;
@@ -58,7 +60,6 @@ async function fetchTable(searchName) {
 
         const data = await response.json();
 
-        let resultsContainer = document.getElementById('results');
         if (!resultsContainer) {
         resultsContainer = document.createElement('div');
         resultsContainer.id = 'results';
@@ -105,6 +106,7 @@ async function fetchTable(searchName) {
         });
 
     } catch (error) {
+        resultsContainer.textContent = 'Sorry, I cannot connect to database'
         console.error('Fetch error:', error);
     }
 }
@@ -158,6 +160,7 @@ async function updateCounts() {
         possibly.textContent = rows;
 
     } catch (error) {
+        resultsContainer.textContent = 'Sorry, I cannot connect to database'
         console.error('Fetch error:', error);
     }
 }

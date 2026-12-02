@@ -6,10 +6,10 @@
     border: 0.3vh dashed #2e522b;
     background: #fff;
     width: 19vh;
-    height: 19vh;
+    height: 20vh;
     margin-right:5vw;
     margin-left:5vw;
-    font-size: 1.2vh;
+    font-size: 1.3vh;
     margin-top:4vh;
 }
 body{
@@ -19,6 +19,7 @@ body{
 
 #results{
     width:100vw;
+    
 }
 
 .inputter{
@@ -63,17 +64,42 @@ nav{
     height: 19vh;
     margin-right:5vw;
     margin-left:5vw;
-    font-size: 1.2vh;
+    font-size: 1.3vh;
     margin-top:4vh;
 }
 
 .logos{
-    position:absolute;
-    top:60vh;
-    right:38vw;
-    height: 30vh;
+    align-self: center;
+    height: 25vh;
+    width: 19vh;
 }
 
 #results{
     font-size: 4.2vh;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+.fulloop{
+    border: 0.3vh dashed #2e522b;
+    background: #fff;
+    width: 80vw;
+    height: 19vh;
+    margin-right:5vw;
+    margin-left:5vw;
+    font-size: 1.3vh;
+    margin-top:4vh;
+}
+
+.secondkiki{
+    align-self: center;
+    height: 25vh;
+    width: 19vh;
+}
+
+.controller{
+    min-height: 60vh;
 }
