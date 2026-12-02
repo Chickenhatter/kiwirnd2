@@ -27,7 +27,7 @@ async function fetchTable() {
         //for each person magic boxes
         resultsContainer.innerHTML = '';
         if (data.length === 0) {
-        resultsContainer.textContent = 'No matching people found.';
+        resultsContainer.textContent = 'No problem here, YAY!!!'; //I want to add an emoji so bad but also noooooooo
         return;
         }
 
