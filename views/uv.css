@@ -1,0 +1,79 @@
+#results {
+  text-align: center;
+}
+
+.lolhuman {
+    border: 0.3vh dashed #2e522b;
+    background: #fff;
+    width: 19vh;
+    height: 19vh;
+    margin-right:5vw;
+    margin-left:5vw;
+    font-size: 1.2vh;
+    margin-top:4vh;
+}
+body{
+    margin:0vw;
+    background-color: #eae6e2;
+}
+
+#results{
+    width:100vw;
+}
+
+.inputter{
+    margin-left: 15vw;
+    margin-right:15vw;
+    width: 70vw;
+    height: 6vh;
+    font-size: 3vh;
+}
+
+.buteon{
+    margin-left: 15vw;
+    margin-right:15vw;
+    width: 70vw;
+    height: 6vh;
+    font-size: 3vh;
+}
+
+nav{
+    background-color: #64d6ff4d;
+    font-size:4vh;
+    text-align:center;
+    border: 0.3vh dashed #2e522b;
+    margin-bottom: 1vh;
+    width: 100vw;
+}
+
+.flex{
+    margin-top:3vw;
+    margin-bottom:3vw;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width:100vw;
+    font-size: 4vh;
+}
+.wlpn{
+    background-color: #64d6ff4d;
+    border: 0.3vh dashed #2e522b;
+    width: 19vh;
+    height: 19vh;
+    margin-right:5vw;
+    margin-left:5vw;
+    font-size: 1.2vh;
+    margin-top:4vh;
+}
+
+.logos{
+    position:absolute;
+    top:60vh;
+    right:38vw;
+    height: 30vh;
+}
+
+#results{
+    font-size: 4.2vh;
+}
