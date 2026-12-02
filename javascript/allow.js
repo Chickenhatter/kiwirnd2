@@ -46,6 +46,7 @@ function chckinout(buttonElement, statusTextElement, isCheckedIn) {
 
 //make the humans boxes/fetch
 async function fetchTable(searchName) {
+    searchName = title(searchName)
     try {
         const response = await fetch(`${config.apiUrl}?select=*&first_name=ilike.${encodeURIComponent(searchName)}`,{
             headers: {
@@ -166,3 +167,14 @@ async function updateCounts() {
 }
 
 updateCounts();
+
+
+
+
+function title(str) {
+  return str
+    .toLowerCase()
+    .split(' ')
+    .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(' ');
+}
