@@ -14,7 +14,7 @@
 <div>
   The second page contains a list of all checked in people who have not signed the event waiver
 </div>
-<img src="https://github.com/Chickenhatter/kiwirnd2/blob/main/imagesrdme/image3.png">
+<img src="https://github.com/Chickenhatter/kiwirnd2/blob/main/imagesrdme/image3.png"  width="50%">
 <div>
 </div>
 <h3>
