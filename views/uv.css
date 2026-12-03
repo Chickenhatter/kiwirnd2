@@ -48,8 +48,8 @@ nav{
 }
 
 .flex{
-    margin-top:3vw;
-    margin-bottom:3vw;
+    margin-top:8hw;
+    margin-bottom:0vw;
     display: flex; 
     justify-content: center;
     align-items: center;
