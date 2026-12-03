@@ -4,6 +4,10 @@
 </div>
 &nbsp;
 <div>
+  The color choice and build is based upon features on the kiwihacks site
+</div>
+&nbsp;
+<div>
   There are two pages for this project which can be accessed by pressing the blue title at the top of the page to switch between the two
 </div>
 &nbsp;
