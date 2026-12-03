@@ -36,4 +36,4 @@
   This has been primarily made for phones but also can be used for laptops, phones can press the button while laptops can just press enter when searching for people
 </div>
 <img src="https://github.com/Chickenhatter/kiwirnd2/blob/main/imagesrdme/image1.png" width="20%">
-<img src="https://github.com/Chickenhatter/kiwirnd2/blob/main/imagesrdme/image2.png" width="20%">
+<img src="https://github.com/Chickenhatter/kiwirnd2/blob/main/imagesrdme/image2.png" width="50%">
