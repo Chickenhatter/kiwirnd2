@@ -8,11 +8,13 @@
 <div>
   The primary page is the sign in, at the top is the number of signups vs check-ins, it must be noted the signups are including people who do not have their parent consent waiver signed. Following this is a text-box where you can place in the name of someone from the sign-ins and will show dob,name,sign in status and consent form status.
 </div>
+<img src="https://github.com/Chickenhatter/kiwirnd2/blob/main/imagesrdme/image4.png">
 <div>
 </div>
 <div>
   The second page contains a list of all checked in people who have not signed the event waiver
 </div>
+<img src="https://github.com/Chickenhatter/kiwirnd2/blob/main/imagesrdme/image3.png">
 <div>
 </div>
 <h3>
@@ -30,3 +32,8 @@
 <div>
   The search bar allows for any type of capitalization of a name
 </div>
+<div>
+  This has been primarily made for phones but also can be used for laptops, phones can press the button while laptops can just press enter when searching for people
+</div>
+<img src="https://github.com/Chickenhatter/kiwirnd2/blob/main/imagesrdme/image1.png">
+<img src="https://github.com/Chickenhatter/kiwirnd2/blob/main/imagesrdme/image2.png">
