@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/1f02886c-5c8f-42f1-a835-dcf1a9f99aa3
+
 <h1>Kiwihacks Podium Task Project</h1>
 <div>
   The website accesses a sql database from supabasa for access for all information and allows all organizers to be able to check-in and check-out people at a time.
